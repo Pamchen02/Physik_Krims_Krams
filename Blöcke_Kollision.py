@@ -115,6 +115,7 @@ def animation_test():
         return block1, block2,
 
 
+
     ani = animation.FuncAnimation(fig, animate,
                                    init_func=init,
                                    frames=len(block_1_list),
