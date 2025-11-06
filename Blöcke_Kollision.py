@@ -124,5 +124,5 @@ def animation_test():
     plt.show()
 
 
-diff_pi()
-#animation_test()
+# diff_pi()
+animation_test()
